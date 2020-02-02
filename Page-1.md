@@ -18,8 +18,8 @@ INS locate people or objects inside a building using radio waves, magnetic field
 The rise of indoor navigation
 
 
- 
-Growth The survey reveals that the majority of organizations across the globe are adopting INS to deliver location-based apps. Nearly all respondents surveyed have deployed or will deploy INS in the next two years. Specifically, 72% of respondents’ organizations have implemented INS, or are in the process of implementing it.
+## The rise of indoor navigation 
+ The survey reveals that the majority of organizations across the globe are adopting INS to deliver location-based apps. Nearly all respondents surveyed have deployed or will deploy INS in the next two years. Specifically, 72% of respondents’ organizations have implemented INS, or are in the process of implementing it.
 Today 38% of respondents’ organizations have already implemented INS. US organizations are leading the globe, with 43% of respondents’ organizations having implemented it already. The UK (33%) and Asia (33%) are not far behind. The full momentum of INS is even more apparent in the fact that almost all (99%) respondents surveyed say that their organization has or plans to implement INS within the next 24 months. This shows how much INS is set to grow in a relatively short time.
 
 
