@@ -15,7 +15,6 @@ INS locate people or objects inside a building using radio waves, magnetic field
  **2.WiFi:** For WIFI navigation, the so-called fingerprinting method is used to locate users of wireless networks through their wireless access points. A WIFI navigation system can be used to identify WIFI hotspots, or to locate signals from a particular user device, such as a smartphone. The strength of WIFI signals are significant but in order to achieve 10-meter accuracy with WIFI, many access points need to be installed throughout a venue.
 
 **3.Geomagnetic:** Modern buildings have a unique magnetic landscape produced by the Earth’s magnetic field that interacts with steel and other materials found in structures of buildings. By utilizing the smartphone’s built-in magnetic sensor (the compass) as well as other sensing technologies, software can pinpoint and track a user’s location indoors to achieve sub-two meters (3-6 feet) navigation accuracy.
-The rise of indoor navigation
 
 
 ## The rise of indoor navigation 
